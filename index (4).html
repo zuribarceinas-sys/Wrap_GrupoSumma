@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Commuting Wrapped 2026 · Grupo Summa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+<div class="phone" id="phone">
+
+  <!-- Textura de grano -->
+  <svg class="grain" aria-hidden="true" width="390" height="844"><filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+
+  <!-- ============ 01 · Portada ============ -->
+  <section class="screen" id="s-main">
+    <div class="glow ring wr-waves" id="g-main-1" aria-hidden="true"></div>
+    <div class="glow ring wr-waves" id="g-main-2" aria-hidden="true"></div>
+    <svg class="ring-svg" aria-hidden="true" width="170" height="170" viewBox="0 0 170 170"><circle class="wr-ring" cx="85" cy="85" r="75" fill="none" stroke="#7CCBF5" stroke-width="4" stroke-linecap="round" transform="rotate(-90 85 85)" style="filter:drop-shadow(0 0 10px rgba(124,203,245,0.9))"/></svg>
+    <img class="disc wr-disc" src="assets/logo-disco.png" alt="Grupo Summa">
+    <div class="col-center">
+      <h1 class="display wr-rise" style="--d:3.3s">Así llegamos a la oficina en 2026</h1>
+      <p class="lead wr-rise" style="--d:3.7s">Un resumen de cuánto nos movimos y de las emisiones de carbono que generaron nuestros traslados.</p>
+    </div>
+  </section>
+
+  <!-- ============ 02 · Qué son las emisiones ============ -->
+  <section class="screen" id="s-emisiones">
+    <div class="glow streak wr-driftA" id="g-emi-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftB" id="g-emi-2" aria-hidden="true"></div>
+    <div class="col-top">
+      <h1 class="display c-white wr-rise" style="--d:0.1s">Primero: ¿qué son las emisiones de carbono?</h1>
+      <div class="list">
+        <div class="list-row wr-rise" style="--d:0.7s">
+          <div class="circle" style="background:#2555A3"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/><path d="M5 13h14"/></svg></div>
+          <span>Autos, motos y autobuses queman gasolina o diésel.</span>
+        </div>
+        <div class="list-row wr-rise" style="--d:1.2s">
+          <div class="circle" style="background:#26A7A9"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10a4 4 0 0 0 0-8 6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18z"/></svg></div>
+          <span>Al quemarla sueltan gases, sobre todo CO₂ (dióxido de carbono), que se quedan en el aire.</span>
+        </div>
+        <div class="list-row wr-rise" style="--d:1.7s">
+          <div class="circle" style="background:#3FA9E0"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0z"/><path d="M12 9v7"/></svg></div>
+          <span>Esos gases atrapan el calor y calientan el planeta.</span>
+        </div>
+      </div>
+      <div class="card-note wr-rise" style="--d:2.4s">Las medimos en <strong class="c-white">toneladas</strong>. Una tonelada son 1,000 kg de estos gases. En este resumen solo contamos las de nuestros traslados de casa a la oficina.</div>
+    </div>
+  </section>
+
+  <!-- ============ 03 · Km al día ============ -->
+  <section class="screen" id="s-kmdia">
+    <div class="glow streak wr-driftA" id="g-kmd-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftB" id="g-kmd-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <p class="display kicker c-blue wr-rise" style="--d:0.2s">Cada día de oficina</p>
+      <h1 class="display big c-blue glow-blue wr-pop" style="--d:0.3s"><span data-to="45" data-dec="0" data-delay="400" data-dur="2400">0</span></h1>
+      <p class="display kicker c-blue wr-rise" style="--d:0.6s">km por persona</p>
+      <p class="lead wr-rise" style="--d:2.8s">es lo que recorremos en promedio, ida y vuelta. En un año suman <strong>10,035 km</strong> por persona.</p>
+    </div>
+  </section>
+
+  <!-- ============ 04 · Km de la empresa ============ -->
+  <section class="screen" id="s-kmtotales">
+    <div class="glow ring wr-pulse" id="g-kmt-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftB" id="g-kmt-2" aria-hidden="true"></div>
+    <div class="globe wr-globe" aria-hidden="true"><div class="earth wr-earth"></div></div>
+    <div class="col-center">
+      <p class="display kicker c-teal wr-rise" style="--d:1s">Entre todos recorremos</p>
+      <h1 class="display big c-teal glow-dark wr-pop" style="--d:1.2s"><span data-to="1.15" data-dec="2" data-delay="1300" data-dur="2200">0.00</span></h1>
+      <p class="display kicker c-teal wr-rise" style="--d:1.5s">millones de km al año</p>
+      <div class="facts">
+        <div class="fact wr-rise" style="--d:3.4s"><b>29</b><span>vueltas a la Tierra</span></div>
+        <div class="fact wr-rise" style="--d:3.7s"><b>3</b><span>viajes a la Luna</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 · Emisiones por persona ============ -->
+  <section class="screen" id="s-trayectos">
+    <div class="glow streak wr-driftA" id="g-tra-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftB" id="g-tra-2" aria-hidden="true"></div>
+    <div class="col-top">
+      <h1 class="display c-lav wr-rise" style="--d:0.2s">¿Cuántas emisiones genera cada persona?</h1>
+      <p class="lead wr-rise" style="--d:0.5s">Toneladas de emisiones al año, por persona.</p>
+    </div>
+    <div class="timeline">
+      <div class="line wr-growyt"></div>
+      <div class="dot wr-pop" style="top:0;--d:0.8s"></div>
+      <div class="item wr-rise" style="top:-4px;--d:0.9s"><b>0.06 t</b><p>La huella más baja.</p></div>
+      <div class="dot wr-pop" style="top:120px;--d:1.3s"></div>
+      <div class="item wr-rise" style="top:114px;--d:1.4s"><b class="mid">0.88 t</b><p>Lo más común es generar unas 0.88 toneladas al año.</p></div>
+      <div class="dot wr-pop" style="top:330px;--d:2s"></div>
+      <div class="item wr-rise" style="top:326px;--d:2.1s"><b>7.82 t</b><p>La huella más alta.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ 06 · El auto ============ -->
+  <section class="screen" id="s-auto">
+    <div class="glow streak wr-driftA" id="g-aut-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftB" id="g-aut-2" aria-hidden="true"></div>
+    <div class="col-top">
+      <h1 class="display c-lav wr-rise" style="--d:0.2s">El auto genera la mayor parte de nuestras emisiones</h1>
+      <div class="bars">
+        <div class="wr-rise" style="--d:0.5s">
+          <div class="bar-head"><span>de los km recorridos</span><b class="c-white"><span data-to="55" data-dec="0" data-suffix="%" data-delay="700" data-dur="1600">0%</span></b></div>
+          <div class="track"><div class="fill wr-grow" style="width:55%;background:#3FA9E0;--d:0.7s"></div></div>
+        </div>
+        <div class="wr-rise" style="--d:0.9s">
+          <div class="bar-head"><span>de las emisiones</span><b class="c-lav"><span data-to="71" data-dec="0" data-suffix="%" data-delay="700" data-dur="1600">0%</span></b></div>
+          <div class="track"><div class="fill wr-grow" style="width:71%;background:#2555A3;--d:1.1s"></div></div>
+        </div>
+      </div>
+      <div class="card-note wr-rise" style="--d:2.4s">
+        <div class="circle"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/><path d="M5 13h14"/></svg></div>
+        <span><strong class="c-white">4 de cada 10</strong> personas manejan solas en al menos una parte de su trayecto.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 · El Metro ============ -->
+  <section class="screen" id="s-metro">
+    <div class="glow streak wr-driftA" id="g-met-1" aria-hidden="true"></div>
+    <p class="display title c-teal wr-rise" style="--d:0.1s">La opción más limpia</p>
+    <div class="ticket wr-card">
+      <div class="stub"><span>WRAPPED 2026 · GRUPO SUMMA</span></div>
+      <div class="train wr-pop" style="--d:1s">
+        <svg role="img" aria-label="Tren del Metro" width="112" height="112" viewBox="0 0 100 100">
+          <rect x="20" y="8" width="60" height="74" rx="16" fill="#3FA9E0"/>
+          <rect x="20" y="8" width="60" height="14" rx="7" fill="#2555A3"/>
+          <rect x="27" y="25" width="46" height="27" rx="7" fill="#0B1020"/>
+          <path d="M33 46 L47 29" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="3" stroke-linecap="round"/>
+          <path d="M41 47 L51 35" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2" stroke-linecap="round"/>
+          <rect x="41" y="13" width="18" height="6" rx="3" fill="#74D9D6"/>
+          <circle cx="31" cy="64" r="5" fill="#FFFFFF"/><circle cx="69" cy="64" r="5" fill="#FFFFFF"/>
+          <rect x="42" y="58" width="16" height="12" rx="3" fill="#26A7A9"/>
+          <path d="M46 67 V61 L50 65 L54 61 V67" stroke="#FFFFFF" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+          <rect x="25" y="74" width="50" height="6" rx="3" fill="#2555A3"/>
+          <path d="M30 82 L24 92 M70 82 L76 92" stroke="#74D9D6" stroke-width="3" stroke-linecap="round"/>
+          <path d="M10 94 H90" stroke="#74D9D6" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1 class="display c-white wr-rise" style="--d:1.3s">METRO</h1>
+      <div class="rule"></div>
+      <div class="stats wr-rise" style="--d:1.6s">
+        <div><b>19%</b><span>de los km</span></div>
+        <div><b>5%</b><span>de las emisiones</span></div>
+      </div>
+    </div>
+    <p class="foot wr-rise" style="--d:2.2s">Por cada km, el Metro genera casi <strong class="c-white">6 veces menos emisiones</strong> que un auto.</p>
+  </section>
+
+  <!-- ============ 08 · Compartir ============ -->
+  <section class="screen" id="s-compartir">
+    <div class="glow ring wr-pulse" id="g-com-1" aria-hidden="true"></div>
+    <div class="glow ring wr-pulse" id="g-com-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <div class="circle badge wr-pop" style="--d:0.1s"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B9D7A3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c3 0 5 2 5 5"/></svg></div>
+      <p class="display kicker c-green wr-rise" style="--d:0.3s">Compartir el auto ayuda</p>
+      <h1 class="display big c-green wr-pop" style="--d:0.5s"><span data-to="6.8" data-dec="1" data-delay="600" data-dur="1800">0.0</span></h1>
+      <p class="display kicker c-green wr-rise" style="--d:0.8s">toneladas de emisiones evitadas al año</p>
+      <p class="lead wr-rise" style="--d:2.6s"><strong>15 personas</strong> comparten auto o taxi para llegar a la oficina.</p>
+    </div>
+  </section>
+
+  <!-- ============ 09 · Sin auto ============ -->
+  <section class="screen" id="s-sinauto">
+    <div class="glow streak wr-driftB" id="g-sin-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftA" id="g-sin-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <h1 class="display big c-teal glow-teal wr-pop" style="--d:0.4s"><span data-to="27" data-dec="0" data-suffix="%" data-delay="500" data-dur="2000">0%</span></h1>
+      <p class="display kicker c-teal wr-rise" style="--d:0.7s">de nosotros no usa auto para llegar a la oficina</p>
+      <div class="icons">
+        <div class="circle wr-pop" style="--d:2.2s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#74D9D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="2"/><path d="M5 10h14"/><circle cx="8.5" cy="14" r="0.8"/><circle cx="15.5" cy="14" r="0.8"/><path d="M7 17v3"/><path d="M17 17v3"/></svg></div>
+        <div class="circle wr-pop" style="--d:2.4s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#74D9D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r="0.8"/><circle cx="15" cy="14" r="0.8"/><path d="M8 21l2-4"/><path d="M16 21l-2-4"/></svg></div>
+        <div class="circle wr-pop" style="--d:2.6s"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#74D9D6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7"/><path d="M10 9l2 7"/><path d="M13 6h3"/></svg></div>
+      </div>
+      <p class="lead wr-rise" style="--d:2.9s">Llegamos en transporte público, caminando o en bici.</p>
+    </div>
+  </section>
+
+  <!-- ============ 10 · Combinar ============ -->
+  <section class="screen" id="s-combinar">
+    <div class="glow ring wr-pulse" id="g-cmb-1" aria-hidden="true"></div>
+    <div class="glow ring wr-pulse" id="g-cmb-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <p class="display kicker c-blue wr-rise" style="--d:0.2s">Varios transportes en un viaje</p>
+      <h1 class="display huge c-blue wr-pop" style="--d:0.5s">1 de cada 4</h1>
+      <p class="display small c-blue wr-rise" style="--d:0.9s">personas usa 2 o 3 transportes para llegar a la oficina</p>
+      <div class="chain">
+        <div class="step wr-pop" style="--d:1.4s">
+          <div class="circle"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7CCBF5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="2"/><path d="M5 10h14"/><circle cx="8.5" cy="14" r="0.8"/><circle cx="15.5" cy="14" r="0.8"/><path d="M7 17v3"/><path d="M17 17v3"/></svg></div>
+          <span>Autobús</span>
+        </div>
+        <div class="arrow wr-fade" style="--d:1.7s"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCBF5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+        <div class="step wr-pop" style="--d:1.9s">
+          <div class="circle"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7CCBF5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r="0.8"/><circle cx="15" cy="14" r="0.8"/><path d="M8 21l2-4"/><path d="M16 21l-2-4"/></svg></div>
+          <span>Metro</span>
+        </div>
+        <div class="arrow wr-fade" style="--d:2.2s"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCBF5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></div>
+        <div class="step wr-pop" style="--d:2.4s">
+          <div class="circle"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#7CCBF5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-4l-2-5H7l-2 5z"/><circle cx="8" cy="17" r="1.6"/><circle cx="16" cy="17" r="1.6"/><path d="M5 13h14"/></svg></div>
+          <span>Taxi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11 · Home office ============ -->
+  <section class="screen" id="s-homeoffice">
+    <div class="glow streak wr-driftB" id="g-hom-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftA" id="g-hom-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <div class="circle badge wr-pop" style="--d:0.1s"><svg aria-hidden="true" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#B9D7A3" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/></svg></div>
+      <p class="display kicker c-green wr-rise" style="--d:0.3s">Trabajar desde casa también ayuda</p>
+      <h1 class="display big c-green wr-pop" style="--d:0.5s"><span data-to="9.6" data-dec="1" data-delay="600" data-dur="2000">0.0</span></h1>
+      <p class="display kicker c-green wr-rise" style="--d:0.8s">toneladas de emisiones evitadas al año</p>
+      <p class="lead wr-rise" style="--d:2.8s">Cada día de home office es un traslado que no se hace. En promedio, hoy son <strong>1.4 días al mes</strong>&nbsp;por persona.</p>
+    </div>
+  </section>
+
+  <!-- ============ 12 · Nuestras emisiones ============ -->
+  <section class="screen" id="s-huella">
+    <div class="glow ring wr-pulse" id="g-hue-1" aria-hidden="true"></div>
+    <div class="glow ring wr-pulse" id="g-hue-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <p class="display kicker c-lav wr-rise" style="--d:0.2s">Nuestras emisiones del año</p>
+      <h1 class="display big c-lav wr-pop" style="--d:0.4s"><span data-to="1.12" data-dec="2" data-delay="500" data-dur="2400">0.00</span></h1>
+      <p class="display kicker c-lav wr-rise" style="--d:0.7s">toneladas por persona</p>
+      <div class="total wr-rise" style="--d:1.4s">
+        <small>Como empresa, al año</small>
+        <b class="display"><span data-to="128" data-dec="0" data-prefix="≈ " data-suffix=" toneladas" data-delay="500" data-dur="2400">≈ 0 toneladas</span></b>
+        <small>de emisiones de carbono</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 13 · Recomendaciones ============ -->
+  <section class="screen" id="s-recos">
+    <div class="glow streak wr-driftB" id="g-rec-1" aria-hidden="true"></div>
+    <div class="glow streak wr-driftA" id="g-rec-2" aria-hidden="true"></div>
+    <div class="col-top">
+      <h1 class="display c-white wr-rise" style="--d:0.1s">¿Cómo podemos reducirlas?</h1>
+      <p class="lead c-blue wr-rise" style="--d:0.4s;color:#7CCBF5">Cuatro acciones para el 2027.</p>
+      <div class="list">
+        <div class="list-row wr-rise" style="--d:0.8s">
+          <div class="circle" style="background:#2555A3"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 15c3 0 5 2 5 5"/></svg></div>
+          <div><h3>Comparte el auto</h3><p>Si tu ruta lo permite, arma carpool con compañeros de tu zona.</p></div>
+        </div>
+        <div class="list-row wr-rise" style="--d:1.15s">
+          <div class="circle" style="background:#26A7A9"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14"/><circle cx="9" cy="14" r="0.8"/><circle cx="15" cy="14" r="0.8"/><path d="M8 21l2-4"/><path d="M16 21l-2-4"/></svg></div>
+          <div><h3>Súbete al transporte público</h3><p>Siempre que se pueda. El Metro genera casi 6 veces menos emisiones por km.</p></div>
+        </div>
+        <div class="list-row wr-rise" style="--d:1.5s">
+          <div class="circle" style="background:#71975F"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-7 8 7"/><path d="M6 10v10h12V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <div><h3>Aprovecha tu home office</h3><p>Cada día en casa es un traslado que no se emite.</p></div>
+        </div>
+        <div class="list-row wr-rise" style="--d:1.85s">
+          <div class="circle" style="background:#3FA9E0"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="16" r="3.5"/><circle cx="18" cy="16" r="3.5"/><path d="M6 16l4-7h5l3 7"/><path d="M10 9l2 7"/><path d="M13 6h3"/></svg></div>
+          <div><h3>Tramos cortos, a pie o en bici</h3><p>Si vives cerca o tu conexión es corta, deja el auto.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 14 · Resumen ============ -->
+  <section class="screen" id="s-resumen">
+    <div class="glow wr-driftB" id="g-res-1" aria-hidden="true"></div>
+    <div class="cover wr-card">
+      <img src="assets/logo.png" alt="Logo de Grupo Summa">
+      <h1 class="display c-white">Commuting Wrapped 2026</h1>
+    </div>
+    <div class="facts">
+      <div class="label wr-fade" style="--d:0.9s">EN NÚMEROS</div>
+      <div class="fact wr-rise" style="--d:1s"><b>1</b><span>Recorremos <strong>45 km al día</strong> por persona.</span></div>
+      <div class="fact wr-rise" style="--d:1.2s"><b>2</b><span>Como empresa, <strong>1.15 millones de km</strong> al año: 29 vueltas a la Tierra.</span></div>
+      <div class="fact wr-rise" style="--d:1.4s"><b>3</b><span>El auto genera el <strong>71%</strong> de nuestras emisiones.</span></div>
+      <div class="fact wr-rise" style="--d:1.6s"><b>4</b><span>El <strong>27%</strong> no usa auto para llegar.</span></div>
+      <div class="fact wr-rise" style="--d:1.8s"><b>5</b><span><strong>1 de cada 4</strong> personas usa 2 o 3 transportes.</span></div>
+    </div>
+    <div class="totals wr-rise" style="--d:2.2s">
+      <div><small>Emisiones por persona</small><b>1.12 t</b></div>
+      <div><small>Emisiones totales</small><b>128 t</b></div>
+    </div>
+    <p class="source wr-fade" style="--d:2.5s">t = toneladas de emisiones de carbono al año · Traslados casa–oficina · Encuesta de movilidad 2026</p>
+  </section>
+
+  <!-- ============ Controles fijos ============ -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <button type="button" class="sound-btn" id="soundBtn" aria-label="Activar o silenciar la música">
+    <svg class="icon-on" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6"/><path d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/></svg>
+    <svg class="icon-off" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M17 9l5 6"/><path d="M22 9l-5 6"/></svg>
+  </button>
+
+  <img class="logo" src="assets/logo.png" alt="Grupo Summa">
+
+  <button type="button" class="tap tap-prev" id="tapPrev" aria-label="Pantalla anterior"></button>
+  <button type="button" class="tap tap-next" id="tapNext" aria-label="Pantalla siguiente"></button>
+
+  <!-- Botón Siguiente (a la derecha) -->
+  <div class="next" id="nextWrap">
+    <span>Siguiente</span>
+    <button type="button" id="nextBtn" aria-label="Siguiente pantalla"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12l7 7 7-7"/></svg></button>
+  </div>
+
+  <button type="button" class="restart hidden" id="restartBtn">Ver de nuevo</button>
+
+  <!-- ============ Pantalla de inicio ============ -->
+  <div class="intro" id="intro">
+    <div class="glow ring wr-pulse" id="g-ini-1" aria-hidden="true"></div>
+    <div class="glow ring wr-pulse" id="g-ini-2" aria-hidden="true"></div>
+    <div class="col-center">
+      <img class="wr-breathe" src="assets/logo.png" alt="Grupo Summa">
+      <h1 class="display c-white" style="font-size:30px;line-height:1.08;font-weight:900">Commuting Wrapped 2026</h1>
+      <p class="lead" style="font-size:16px">Sube el volumen: este recorrido viene con música.</p>
+      <button type="button" class="start-btn" id="startBtn"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#0B1020"><path d="M7 4.5v15l13-7.5z"/></svg>Toca para empezar</button>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<audio id="music" src="assets/musica.mp3" loop preload="auto"></audio>
+
+<script>
+(function () {
+  var phone = document.getElementById('phone');
+  var screens = Array.prototype.slice.call(document.querySelectorAll('.screen'));
+  var N = screens.length;
+  var progress = document.getElementById('progress');
+  var nextWrap = document.getElementById('nextWrap');
+  var restartBtn = document.getElementById('restartBtn');
+  var soundBtn = document.getElementById('soundBtn');
+  var intro = document.getElementById('intro');
+  var music = document.getElementById('music');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var i = 0;
+  var started = false;
+  var soundOn = true;
+  var rafs = [];
+  var swipedAt = 0;
+
+  try { soundOn = localStorage.getItem('wr-sound') !== 'off'; } catch (e) {}
+  music.volume = 0.6;
+
+  /* Escala el "teléfono" para que quepa en cualquier pantalla */
+  function fit() {
+    var s = Math.min(window.innerWidth / 390, window.innerHeight / 844);
+    phone.style.setProperty('--fit', Math.round(s * 1000) / 1000);
+  }
+  fit();
+  window.addEventListener('resize', fit);
+
+  /* Barra de progreso */
+  for (var k = 0; k < N; k++) {
+    var seg = document.createElement('div');
+    seg.className = 'seg';
+    seg.innerHTML = '<div class="bar"></div>';
+    progress.appendChild(seg);
+  }
+
+  function updateProgress() {
+    var segs = progress.children;
+    for (var k = 0; k < segs.length; k++) {
+      segs[k].className = 'seg' + (k < i ? ' done' : k === i ? ' now' : '');
+      var old = segs[k].firstChild;
+      var bar = old.cloneNode(false); // reinicia la animación de llenado
+      segs[k].replaceChild(bar, old);
+    }
+  }
+
+  /* Números que cuentan hacia arriba */
+  function fmt(v, dec) {
+    return v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+
+  function runCounters(screen) {
+    rafs.forEach(cancelAnimationFrame);
+    rafs = [];
+    var els = screen.querySelectorAll('[data-to]');
+    Array.prototype.forEach.call(els, function (el) {
+      var to = parseFloat(el.dataset.to);
+      var dec = parseInt(el.dataset.dec || '0', 10);
+      var pre = el.dataset.prefix || '';
+      var suf = el.dataset.suffix || '';
+      var delay = parseFloat(el.dataset.delay || '0');
+      var dur = parseFloat(el.dataset.dur || '1600');
+      if (reduce) { el.textContent = pre + fmt(to, dec) + suf; return; }
+      var start = performance.now();
+      var step = function (now) {
+        var t = Math.min(1, Math.max(0, (now - start - delay) / dur));
+        var e = 1 - Math.pow(1 - t, 3);
+        el.textContent = pre + fmt(to * e, dec) + suf;
+        if (t < 1) rafs.push(requestAnimationFrame(step));
+      };
+      rafs.push(requestAnimationFrame(step));
+    });
+  }
+
+  function show(n) {
+    i = Math.max(0, Math.min(N - 1, n));
+    screens.forEach(function (s, k) { s.classList.toggle('active', k === i); });
+    updateProgress();
+    runCounters(screens[i]);
+    var last = i === N - 1;
+    nextWrap.classList.toggle('hidden', last);
+    restartBtn.classList.toggle('hidden', !last);
+  }
+
+  function go(d) {
+    var n = Math.max(0, Math.min(N - 1, i + d));
+    if (n !== i) show(n);
+    if (soundOn && music.paused) music.play().catch(function () {});
+  }
+
+  /* Música */
+  function paintSound() { soundBtn.classList.toggle('muted', !soundOn); }
+  paintSound();
+  soundBtn.addEventListener('click', function () {
+    soundOn = !soundOn;
+    try { localStorage.setItem('wr-sound', soundOn ? 'on' : 'off'); } catch (e) {}
+    if (soundOn) music.play().catch(function () {}); else music.pause();
+    paintSound();
+  });
+
+  /* Botones */
+  document.getElementById('startBtn').addEventListener('click', function () {
+    started = true;
+    intro.classList.add('hidden');
+    try { music.currentTime = 0; } catch (e) {}
+    if (soundOn) music.play().catch(function () {});
+    show(0);
+  });
+  document.getElementById('nextBtn').addEventListener('click', function () { go(1); });
+  document.getElementById('tapNext').addEventListener('click', function () { if (Date.now() - swipedAt > 400) go(1); });
+  document.getElementById('tapPrev').addEventListener('click', function () { if (Date.now() - swipedAt > 400) go(-1); });
+  restartBtn.addEventListener('click', function () { show(0); });
+
+  /* Teclado */
+  window.addEventListener('keydown', function (e) {
+    if (!started) return;
+    if (e.key === 'ArrowRight' || e.key === 'ArrowDown') go(1);
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') go(-1);
+  });
+
+  /* Deslizar con el dedo */
+  var x0 = null;
+  window.addEventListener('touchstart', function (e) { if (e.touches && e.touches[0]) x0 = e.touches[0].clientX; }, { passive: true });
+  window.addEventListener('touchend', function (e) {
+    if (x0 === null || !started) return;
+    var t = e.changedTouches && e.changedTouches[0];
+    if (!t) return;
+    var dx = t.clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 50) { swipedAt = Date.now(); go(dx < 0 ? 1 : -1); }
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
